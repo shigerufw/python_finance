@@ -1,0 +1,46 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python caches & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Generated / scratch data outputs (keep folder via .gitkeep)
+data/output/*
+!data/output/.gitkeep
+*.db
+*.sqlite3
+*.log
+*.parquet
+*.feather
+
+# Local agentic layer (kept local, not tracked in Git)
+.agent/
+.agents/
+AGENTS.md
+GEMINI.md
+CLAUDE.md
+.claude/
+.cursor/
+.opencode/
